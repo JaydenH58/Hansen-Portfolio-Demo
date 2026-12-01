@@ -1,11 +1,58 @@
 body{
-    background-color: #367588;
+    background-color: #001233;
 }
-
+header, main, footer{
+    color:#d6dded;
+}
 main{
-    background-color: #ffffff;
+    background-color: #002855;
     width: 80%;
     margin:0 auto;
     padding: 20px;
     border-radius:10px;
+}
+ nav {
+        background-color: #001845;
+}
+nav a {
+        color: #d6dded;
+        border-left: 4px solid #0466C8;
+
+}
+nav a:hover {
+        background-color: #33415C;
+}
+nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+    nav a {
+        text-decoration: none;
+        padding: 0.5rem;
+        display: block;
+        margin: .25rem;
+    }
+
+/*===========MEDIA QUERY (Medium)==========*/
+@media screen and (min-width:817px){
+    body{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+     header, nav, footer{
+        grid-column: 1/-1;
+    }
+}
+
+/*===========MEDIA QUERY (Small)==========*/
+@media screen and (max-width:600px){
+    body{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    header, nav, footer{
+        grid-column: 1;
+    }
+    
 }
