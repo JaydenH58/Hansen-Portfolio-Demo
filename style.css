@@ -30,7 +30,10 @@ main{
     margin:3rem auto;
     border-radius:10px;
     padding: 1rem;
-    border-left: 4px solid #0466C8;
+    border-left: 4px solid 
+    #0466C8;
+    border-right: 4px solid #0466C8;
+    grid-template-columns: subgrid;
 }
  nav {
         background-color: #001845;
@@ -82,7 +85,6 @@ a {
 .maincontent {
     background-color: #002855;
     color:#dcdded;
-    grid-column: 1/-1;
     padding: 1rem;
     margin-left:1rem;
     margin-right: 1rem;
@@ -94,16 +96,18 @@ a {
         display:flex;
         flex-wrap: wrap;
         margin: 3em;
+        grid-column: span 1;
  }
  .card-row-vertical section h3{
     text-align: center;
     padding:1em;
-
+    grid-column: span 1;
 
  }
 .card-row{
     display: flex;
     flex-wrap: wrap;
+    grid-column: 1;
 }
 .card-row section{
         width: 40%;
@@ -119,9 +123,7 @@ a {
      header, nav, footer{
         grid-column: 1/-1;
     }
-    main{
-        grid-column: 1/-1;
-    }
+    
    
 }
 
