@@ -7,6 +7,7 @@
     text:#d6dded
     text Muted: #a8b1c3;
     border: #0466C8
+    Links: #0353A4
 ===============================*/
 
 /*==== Base Styles====*/
@@ -27,7 +28,7 @@ header{
 main{
     background-color: #002855;
     width: 80%;
-    margin:0 auto;
+    margin:3rem auto;
     border-radius:10px;
     padding: 1rem;
     border-left: 4px solid #0466C8;
@@ -58,6 +59,10 @@ nav ul {
     img {
         width: 100%;
     }
+a {
+    text-decoration: none;
+    color:#0353A4;
+}
 .nameplate {
     h2{
         margin:0px 10px;
