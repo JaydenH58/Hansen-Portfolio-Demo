@@ -35,6 +35,7 @@ main{
 }
  nav {
         background-color: #001845;
+        display: flex;
 }
 nav a {
         color: #d6dded;
@@ -55,6 +56,7 @@ nav ul {
         padding: 0.5rem;
         display: block;
         margin: .25rem;
+        width:100vw;
     }
     img {
         width: 100%;
@@ -84,13 +86,24 @@ a {
     border-left: 4px solid #0466C8;
     border-radius: 10px;
 }
- .card-row{
+ .card-row-vertical{
         display:flex;
+        flex-wrap: wrap;
+        margin: 3em;
+ }
+ .card-row-vertical section h3{
+    text-align: center;
+    padding:1em;
+
+
+ }
+.card-row{
+    display: flex;
+    flex-wrap: wrap;
 }
 .card-row section{
-        width: 60%;
-        margin: 5px;
-        
+        width: 40%;
+        margin: 1rem;
 }
 /*===========MEDIA QUERY (Medium)==========*/
 @media screen and (min-width:817px){
@@ -118,13 +131,14 @@ a {
     }
     img{
         width:100%;
+        
     }
     .card-row{
         display:flex;
     }
     .card-row section{
-        width:40%;
-        margin: 5px;
+        width:60%;
+        margin: 1rem;
     }
     iframe {
         width: fit-content;
