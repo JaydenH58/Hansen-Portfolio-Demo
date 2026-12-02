@@ -13,10 +13,9 @@
 /*==== Base Styles====*/
 body{
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    margin:0;
     background-color: #001233;
     display:grid;
-
+    overflow-x: hidden;
 }
 header, main, footer{
     color:#d6dded;
@@ -52,6 +51,7 @@ nav ul {
         padding: 0;
     }
     nav a {
+        
         text-decoration: none;
         padding: 0.5rem;
         display: block;
@@ -73,6 +73,10 @@ a {
         margin:0px 10px; 
         text-decoration: underline;
         font-style: italic;
+    }
+    img{
+        
+        width:300px;
     }
 }
 .maincontent {
@@ -105,6 +109,7 @@ a {
         width: 40%;
         margin: 1rem;
 }
+
 /*===========MEDIA QUERY (Medium)==========*/
 @media screen and (min-width:817px){
     body{
@@ -124,7 +129,6 @@ a {
 @media screen and (max-width:600px){
     body{
         display: grid;
-        grid-template-columns: 1fr;
     }
     header, nav, footer{
         grid-column: 1;
