@@ -33,7 +33,11 @@ main{
     border-left: 4px solid 
     #0466C8;
     border-right: 4px solid #0466C8;
-    grid-template-columns: subgrid;
+    
+    
+}
+.anchor{
+    grid-column: 1/-1;
 }
  nav {
         background-color: #001845;
@@ -53,17 +57,17 @@ nav ul {
         margin: 0;
         padding: 0;
     }
-    nav a {
+nav a {
         
         text-decoration: none;
         padding: 0.5rem;
         display: block;
         margin: .25rem;
         width:90vw;
-    }
-    img {
+}
+img {
         width: 100%;
-    }
+}
 a {
     text-decoration: none;
     color:#0353A4;
@@ -81,6 +85,15 @@ a {
         
         width:300px;
     }
+    background-color: #002855;
+    color:#dcdded;
+    padding: 1rem;
+    margin-left:1rem;
+    margin-right: 1rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid #0466C8;
+    border-radius: 10px;
+    grid-column: 1/-1;
 }
 .maincontent {
     background-color: #002855;
@@ -91,6 +104,8 @@ a {
     margin-bottom: 1rem;
     border-left: 4px solid #0466C8;
     border-radius: 10px;
+    grid-column: 1;
+
 }
  .card-row-vertical{
         display:flex;
@@ -114,20 +129,20 @@ a {
         margin: 1rem;
 }
 
-/*===========MEDIA QUERY (Medium)==========*/
-@media screen and (min-width:817px){
-    body{
+/*===========MEDIA QUERY (Laptops and Larger)==========*/
+@media screen and (min-width:1417px){
+    body, main{
         display: grid;
         grid-template-columns: 1fr 1fr;
     }
-     header, nav, footer{
+     header, nav, footer,main{
         grid-column: 1/-1;
     }
     
    
 }
 
-/*===========MEDIA QUERY (Small)==========*/
+/*===========MEDIA QUERY (Tablets and smaller)==========*/
 @media screen and (max-width:600px){
     body{
         display: grid;
