@@ -128,6 +128,17 @@ a {
         width: 40%;
         margin: 1rem;
 }
+.Contact {
+    display: flex;
+    align-items:flex-start;
+    gap: 8px;
+    flex-direction: column;
+}
+.icon {
+    width: 2em;
+    height: 2em;
+    flex-shrink: 0;
+}
 
 /*===========MEDIA QUERY (Laptops and Larger)==========*/
 @media screen and (min-width:1417px){
