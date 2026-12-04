@@ -108,10 +108,10 @@ a {
 
 }
  .card-row-vertical{
-        display:flex;
-        flex-wrap: wrap;
-        margin: 3em;
-        grid-column: span 1;
+    display:flex;
+    flex-wrap: wrap;
+    margin: 3em;
+    grid-column: span 1;
  }
  .card-row-vertical section h3{
     text-align: center;
@@ -125,8 +125,8 @@ a {
     grid-column: 1;
 }
 .card-row section{
-        width: 40%;
-        margin: 1rem;
+    width: 40%;
+    margin: 1rem;
 }
 .Contact {
     display: flex;
@@ -148,9 +148,7 @@ a {
     }
      header, nav, footer,main{
         grid-column: 1/-1;
-    }
-    
-   
+    } 
 }
 
 /*===========MEDIA QUERY (Tablets and smaller)==========*/
